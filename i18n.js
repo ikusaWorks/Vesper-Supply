@@ -157,6 +157,7 @@
     'foot.site': 'Sitio',
     'foot.contact': 'Contacto',
     'foot.rights': 'Todos los derechos reservados.',
+    'foot.credit': 'Diseñado por',
     'foot.tagline': 'Donde la industria se encuentra con la ejecución'
   };
 
